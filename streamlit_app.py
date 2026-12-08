@@ -1,4 +1,4 @@
-"""Roger's reduced class-project entry point. No Node, AI actions or account access."""
+"""Roger's reduced class-project entry point. No Node, AI actions, or account access."""
 
 from pathlib import Path
 
