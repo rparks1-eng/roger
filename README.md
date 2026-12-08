@@ -5,7 +5,7 @@ opens the course library on this Mac. Open an existing class or add a course,
 save a PDF or Office document, mark a syllabus, and use Assignments for a personal
 checklist. Imported documents and assignment checkmarks persist on this computer.
 Saved documents reflect the last available copy. Personal checkmarks never submit
-work or change grades in Canvas.
+work or change your grades in Canvas.
 
 For a portable walkthrough choose **Courses → Sample course → Open the case reading**.
 Write a note, then choose **Study → Recall practice**, explain the reading from
